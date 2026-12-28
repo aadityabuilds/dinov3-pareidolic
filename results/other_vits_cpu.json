@@ -1,0 +1,251 @@
+{
+  "vit_base_patch16_rope_224.naver_in1k": {
+    "model": "vit_base_patch16_rope_224.naver_in1k",
+    "img_size": [
+      224,
+      224
+    ],
+    "grid": [
+      14,
+      14
+    ],
+    "num_prefix_tokens": 1,
+    "has_rope": true,
+    "has_pos_embed": false,
+    "zeroed_pos_embed": false,
+    "arms": {
+      "standard": {
+        "lin_eq4": 0.13315,
+        "single_img_pc1_moran_z": -0.957,
+        "shift_3_5_err_pct": 68.68465
+      },
+      "prefix_only": {
+        "lin_eq4": 0.07589,
+        "single_img_pc1_moran_z": -1.011,
+        "shift_3_5_err_pct": 54.06294
+      },
+      "toroidal_only": {
+        "lin_eq4": 0.07036,
+        "single_img_pc1_moran_z": -0.971,
+        "shift_3_5_err_pct": 56.82991
+      },
+      "both_fixed": {
+        "lin_eq4": -0.00417,
+        "single_img_pc1_moran_z": -1.095,
+        "shift_3_5_err_pct": 0.00016
+      }
+    },
+    "parity_max_abs_diff": 0.00010776519775390625
+  },
+  "vit_betwixt_patch16_rope_reg4_gap_256.sbb_in1k": {
+    "model": "vit_betwixt_patch16_rope_reg4_gap_256.sbb_in1k",
+    "img_size": [
+      256,
+      256
+    ],
+    "grid": [
+      16,
+      16
+    ],
+    "num_prefix_tokens": 4,
+    "has_rope": true,
+    "has_pos_embed": false,
+    "zeroed_pos_embed": false,
+    "arms": {
+      "standard": {
+        "lin_eq4": 0.17445,
+        "single_img_pc1_moran_z": 2.753,
+        "shift_3_5_err_pct": 95.17223
+      },
+      "prefix_only": {
+        "lin_eq4": 0.10199,
+        "single_img_pc1_moran_z": 3.358,
+        "shift_3_5_err_pct": 81.03527
+      },
+      "toroidal_only": {
+        "lin_eq4": 0.19652,
+        "single_img_pc1_moran_z": 9.149,
+        "shift_3_5_err_pct": 98.97296
+      },
+      "both_fixed": {
+        "lin_eq4": -0.00054,
+        "single_img_pc1_moran_z": 0.629,
+        "shift_3_5_err_pct": 0.00041
+      }
+    },
+    "parity_max_abs_diff": 0.000850677490234375
+  },
+  "eva02_base_patch14_224.mim_in22k": {
+    "model": "eva02_base_patch14_224.mim_in22k",
+    "img_size": [
+      224,
+      224
+    ],
+    "grid": [
+      16,
+      16
+    ],
+    "num_prefix_tokens": 1,
+    "has_rope": true,
+    "has_pos_embed": true,
+    "zeroed_pos_embed": false,
+    "arms": {
+      "standard": {
+        "lin_eq4": 0.18453,
+        "single_img_pc1_moran_z": 0.941,
+        "shift_3_5_err_pct": 69.25363
+      },
+      "prefix_only": {
+        "lin_eq4": 0.16039,
+        "single_img_pc1_moran_z": 0.058,
+        "shift_3_5_err_pct": 67.0225
+      },
+      "toroidal_only": {
+        "lin_eq4": 0.18482,
+        "single_img_pc1_moran_z": 0.616,
+        "shift_3_5_err_pct": 64.99034
+      },
+      "both_fixed": {
+        "lin_eq4": 0.17437,
+        "single_img_pc1_moran_z": 0.016,
+        "shift_3_5_err_pct": 63.31588
+      }
+    },
+    "parity_max_abs_diff": 0.00019168853759765625
+  },
+  "eva02_base_patch14_224.mim_in22k__zero_ape": {
+    "model": "eva02_base_patch14_224.mim_in22k",
+    "img_size": [
+      224,
+      224
+    ],
+    "grid": [
+      16,
+      16
+    ],
+    "num_prefix_tokens": 1,
+    "has_rope": true,
+    "has_pos_embed": true,
+    "zeroed_pos_embed": true,
+    "arms": {
+      "standard": {
+        "lin_eq4": 0.03458,
+        "single_img_pc1_moran_z": -1.194,
+        "shift_3_5_err_pct": 45.3345
+      },
+      "prefix_only": {
+        "lin_eq4": 0.00904,
+        "single_img_pc1_moran_z": -1.69,
+        "shift_3_5_err_pct": 39.86227
+      },
+      "toroidal_only": {
+        "lin_eq4": 0.01828,
+        "single_img_pc1_moran_z": -1.893,
+        "shift_3_5_err_pct": 20.24785
+      },
+      "both_fixed": {
+        "lin_eq4": 0.00125,
+        "single_img_pc1_moran_z": -2.417,
+        "shift_3_5_err_pct": 0.00029
+      }
+    },
+    "parity_max_abs_diff": 0.000293731689453125
+  },
+  "eva02_base_patch16_clip_224.merged2b": {
+    "model": "eva02_base_patch16_clip_224.merged2b",
+    "img_size": [
+      224,
+      224
+    ],
+    "grid": [
+      14,
+      14
+    ],
+    "num_prefix_tokens": 1,
+    "has_rope": true,
+    "has_pos_embed": true,
+    "zeroed_pos_embed": false,
+    "arms": {
+      "standard": {
+        "lin_eq4": 0.09469,
+        "single_img_pc1_moran_z": -2.197,
+        "shift_3_5_err_pct": 68.09146
+      },
+      "prefix_only": {
+        "lin_eq4": 0.07803,
+        "single_img_pc1_moran_z": -2.209,
+        "shift_3_5_err_pct": 62.17761
+      },
+      "toroidal_only": {
+        "lin_eq4": 0.08595,
+        "single_img_pc1_moran_z": -2.245,
+        "shift_3_5_err_pct": 60.82544
+      },
+      "both_fixed": {
+        "lin_eq4": 0.07326,
+        "single_img_pc1_moran_z": -2.076,
+        "shift_3_5_err_pct": 57.39349
+      }
+    },
+    "parity_max_abs_diff": 9.019672870635986e-05
+  },
+  "eva02_base_patch16_clip_224.merged2b__zero_ape": {
+    "model": "eva02_base_patch16_clip_224.merged2b",
+    "img_size": [
+      224,
+      224
+    ],
+    "grid": [
+      14,
+      14
+    ],
+    "num_prefix_tokens": 1,
+    "has_rope": true,
+    "has_pos_embed": true,
+    "zeroed_pos_embed": true,
+    "arms": {
+      "standard": {
+        "lin_eq4": 0.05234,
+        "single_img_pc1_moran_z": -2.468,
+        "shift_3_5_err_pct": 56.49618
+      },
+      "prefix_only": {
+        "lin_eq4": 0.03375,
+        "single_img_pc1_moran_z": -2.702,
+        "shift_3_5_err_pct": 45.26319
+      },
+      "toroidal_only": {
+        "lin_eq4": 0.02792,
+        "single_img_pc1_moran_z": -2.262,
+        "shift_3_5_err_pct": 36.99865
+      },
+      "both_fixed": {
+        "lin_eq4": 0.01068,
+        "single_img_pc1_moran_z": -2.652,
+        "shift_3_5_err_pct": 0.00045
+      }
+    },
+    "parity_max_abs_diff": 0.00010669231414794922
+  },
+  "vit_base_patch16_siglip_224.v2_webli": {
+    "model": "vit_base_patch16_siglip_224.v2_webli",
+    "img_size": [
+      224,
+      224
+    ],
+    "grid": [
+      14,
+      14
+    ],
+    "num_prefix_tokens": 0,
+    "has_rope": false,
+    "has_pos_embed": true,
+    "zeroed_pos_embed": false,
+    "arms": {
+      "standard": {
+        "lin_eq4": 0.27798,
+        "single_img_pc1_moran_z": 1.04
+      }
+    }
+  }
+}

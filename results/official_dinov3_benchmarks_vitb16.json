@@ -1,0 +1,140 @@
+{
+  "model": "vit_base_patch16_dinov3.lvd1689m",
+  "arms": {
+    "before": "baseline",
+    "after": "both_toroidal (un-rotated special tokens + toroidal 2D RoPE)"
+  },
+  "ade20k_seg_miou": {
+    "before": {
+      "mean": 49.04,
+      "ci95_halfwidth": 0.09,
+      "n_runs": 3
+    },
+    "after": {
+      "mean": 44.61,
+      "ci95_halfwidth": 0.27,
+      "n_runs": 3
+    }
+  },
+  "nyuv2_depth_rmse": {
+    "before": {
+      "runs": [
+        0.437,
+        0.445,
+        0.448
+      ],
+      "mean": 0.443,
+      "sd": 0.006,
+      "ci95_halfwidth": 0.014
+    },
+    "after": {
+      "runs": [
+        0.543,
+        0.543,
+        0.536
+      ],
+      "mean": 0.541,
+      "sd": 0.004,
+      "ci95_halfwidth": 0.011
+    }
+  },
+  "davis2017_jf": {
+    "before": {
+      "runs": [
+        65.55,
+        72.12,
+        70.87
+      ],
+      "mean": 69.51,
+      "sd": 3.49,
+      "ci95_halfwidth": 8.67,
+      "full_jf": 69.45,
+      "n_objects": 61
+    },
+    "after": {
+      "runs": [
+        64.34,
+        70.62,
+        63.8
+      ],
+      "mean": 66.25,
+      "sd": 3.79,
+      "ci95_halfwidth": 9.41,
+      "full_jf": 66.22,
+      "n_objects": 61
+    }
+  },
+  "spair71k_pck01": {
+    "before": {
+      "runs": [
+        53.25,
+        53.68,
+        53.84
+      ],
+      "mean": 53.59,
+      "sd": 0.3,
+      "ci95_halfwidth": 0.75,
+      "full_pck": 53.59
+    },
+    "after": {
+      "runs": [
+        50.75,
+        51.12,
+        51.43
+      ],
+      "mean": 51.1,
+      "sd": 0.34,
+      "ci95_halfwidth": 0.84,
+      "full_pck": 51.1
+    }
+  },
+  "roxford_hard_map": {
+    "before": {
+      "runs": [
+        59.71,
+        67.0,
+        59.43
+      ],
+      "mean": 62.05,
+      "sd": 4.29,
+      "ci95_halfwidth": 10.66,
+      "full_map": 62.01
+    },
+    "after": {
+      "runs": [
+        51.93,
+        59.09,
+        58.39
+      ],
+      "mean": 56.47,
+      "sd": 3.95,
+      "ci95_halfwidth": 9.82,
+      "full_map": 56.41
+    }
+  },
+  "roxford_medium_map": {
+    "before": {
+      "runs": [
+        77.8,
+        80.56,
+        74.87
+      ],
+      "mean": 77.74,
+      "sd": 2.84,
+      "ci95_halfwidth": 7.07,
+      "full_map": 77.74
+    },
+    "after": {
+      "runs": [
+        71.55,
+        73.12,
+        71.35
+      ],
+      "mean": 72.01,
+      "sd": 0.97,
+      "ci95_halfwidth": 2.41,
+      "full_map": 72.0
+    }
+  },
+  "wall_elapsed_s": 558.4
+}
